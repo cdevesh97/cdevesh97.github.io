@@ -7,23 +7,11 @@ author_profile: false
 
 {% include base_path %}
 
-## Research Assistance
+## Working Paper
 
-Ongoing projects I contribute to as a Research Associate at the Indian School of Business.
+**Temporary Infrastructure Disruption and Persistent Reallocation** <br>
+*with Shekhar Tomar (Indian School of Business)*
 
-**Global Shocks and the Localization of Supply Chains** <br>
-*Research Associate to Prof. Shekhar Tomar, Prof. Kanika Mahajan and Prof. Anindya Chakraborty*
+How does access to alternative trade gateways shape the cost of a temporary infrastructure disruption? Using US export data by product and port around the 2014–15 West Coast port labour dispute, we document a persistent reallocation of exports toward East Coast ports without a decline in total exports, pointing to gateway substitutability and switching costs in transport networks.
 
-How Indian supply chains restructured after the Russia–Ukraine war, using E-Way Bill transaction data.
-
-**Multi-Plant Firms and Regional Business Cycle Co-movement** <br>
-*Research Associate to Prof. Shekhar Tomar, Prof. Kanika Mahajan and Prof. Anindya Chakraborty*
-
-How multi-plant firms transmit shocks across regions, using plant-level data on 114,000 firms.
-
-## Master's Thesis
-
-**Agricultural Trade using Machine Learning in Gravity Models** <br>
-*IGIDR, 2021*
-
-Compares gravity estimators with machine-learning methods in predicting bilateral agricultural trade flows, 1988–2016.
+*Draft available on request.*
