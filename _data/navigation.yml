@@ -8,8 +8,6 @@ main:
     url: /
   - title: "Research"
     url: /research/
-  - title: "CV"
-    url: /cv/
 
 # Add back when there is content:
 #  - title: "Teaching"
